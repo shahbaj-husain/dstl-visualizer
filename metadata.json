@@ -1,0 +1,6 @@
+{
+  "name": "DSTL Visualizer",
+  "description": "Interactive step-by-step visualizer for Discrete Structures and Theory of Logic covering relations, lattices, logic, K-maps, groups, recurrences, trees, and graph algorithms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
